@@ -12,3 +12,8 @@
 Структура: `index.html`, `pages/index.css` (импорты), `blocks/` (стили по БЭМ Nested), `vendor/normalize.css`, `images/`.
 
 Автор: студент ПИ23-1в.
+
+## Ссылки
+
+- Репозиторий: https://github.com/Matbeyka2003/nauchitsya-uchitsya-2-matvey_pi231v
+- Опубликованный проект: https://matbeyka2003.github.io/nauchitsya-uchitsya-2-matvey_pi231v/
