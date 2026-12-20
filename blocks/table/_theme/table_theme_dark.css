@@ -1,0 +1,7 @@
+.table_theme_dark {
+  position: relative;
+  z-index: 1;
+  width: 60%;
+  max-width: none;
+  margin: 20px auto 0;
+}

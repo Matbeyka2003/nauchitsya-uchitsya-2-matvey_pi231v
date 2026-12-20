@@ -1,0 +1,7 @@
+.khan__book-pic {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 620 / 608;
+  object-fit: cover;
+}

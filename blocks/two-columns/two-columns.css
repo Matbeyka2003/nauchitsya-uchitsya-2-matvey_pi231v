@@ -1,0 +1,7 @@
+.two-columns {
+  display: flex;
+  justify-content: space-between;
+  box-sizing: border-box;
+  width: 80%;
+  min-width: 784px;
+}
